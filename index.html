@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>طلب مروحة سقف</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>مروحة سقف أصلية 🌬️</h1>
+    <video controls>
+      <source src="fan.mp4" type="video/mp4" />
+      متصفحك لا يدعم عرض الفيديو
+    </video>
+
+
+    <p class="price">السعر: 25,000 د.ع</p>
+    <button id="orderBtn">طلب الآن</button>
+
+    <form id="orderForm" class="hidden">
+      <h3>أدخل معلوماتك للحجز</h3>
+      <input type="text" id="name" placeholder="الاسم الكامل" required />
+      <input type="tel" id="phone" placeholder="رقم الهاتف" required />
+      <textarea id="address" placeholder="العنوان بالتفصيل" required></textarea>
+      <button type="submit">إرسال الطلب</button>
+    </form>
+
+    <p id="msg" class="msg"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
